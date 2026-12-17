@@ -1,0 +1,11 @@
+# Modelfile — Ani Vautrain Mobile (recette de base)
+# Les poids du modèle publié vivent sur Ollama Hub : damsvautrain/ani-vautrain-mobile
+# Ce fichier est la recette, pas le modèle.
+
+FROM llama3.2:1b
+
+PARAMETER num_ctx 2048
+PARAMETER temperature 0.8
+
+# Prompt système : à compléter par Damien avec sa version de référence.
+# SYSTEM """..."""

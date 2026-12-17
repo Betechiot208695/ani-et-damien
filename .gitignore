@@ -1,0 +1,23 @@
+# Secrets — jamais de commit, jamais
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+github-recovery-codes.txt
+
+# Poids de modèles — ils vivent sur Ollama Hub et en local, pas dans Git
+*.gguf
+*.bin
+*.safetensors
+
+# Dépendances et build
+node_modules/
+dist/
+.vercel
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
